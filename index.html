@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Verde Ciudad</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Encabezado y Navegación Compartida -->
+    <header class="header">
+        <div class="container flex justify-between items-center py-4">
+            <h1 class="text-3xl font-bold">Verde Ciudad</h1>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link active">Inicio</a>
+                <a href="sobre.html" class="nav-link">Sobre la Campaña</a>
+                <a href="acciones.html" class="nav-link">Cómo Participar</a>
+                <a href="contacto.html" class="nav-link">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contenido Principal: Inicio -->
+    <main>
+        <section class="section">
+            <div class="container bg-white rounded-xl shadow-2xl overflow-hidden md:flex">
+                <!-- Banner Principal -->
+                <div class="md:w-1/2 p-8 md:p-12 space-y-6 banner-content">
+                    <h2 class="text-4xl md:text-5xl font-extrabold leading-tight" style="color: var(--color-primary);">
+                        Un metro cuadrado de vida sostenible
+                    </h2>
+                    <p class="text-2xl font-semibold" style="color: var(--color-accent-gray);">
+                        Convierte tu pequeño espacio en un gran pulmón. Planta vida, respira futuro.
+                    </p>
+                    <p class="text-gray-600">
+                        Nuestra campaña busca movilizar a la ciudadanía para que active micro-espacios verdes en sus hogares, balcones o patios. Creemos que la suma de pequeños esfuerzos individuales puede generar un impacto ecológico significativo en la calidad del aire y la biodiversidad urbana.
+                    </p>
+                    <a href="sobre.html" class="btn-primary">
+                        Conoce la Campaña
+                    </a>
+                </div>
+                <!-- Imagen de Referencia para el Banner -->
+                <div class="md:w-1/2 h-64 md:h-96">
+                    <!-- Placeholder actualizado con el nuevo verde de acento (#4ade80) -->
+                    <img src="medio-ambiente.jpg" 
+                         alt="Ilustración de un balcón lleno de plantas urbanas y flores" width="708" height="400" 
+                         class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+        
+        <!-- Sección de Propósito -->
+        <section class="section py-8">
+            <div class="container grid-3-cols text-center">
+                <div class="card">
+                    <span style="font-size: 3rem; color: var(--color-secondary);">🌱</span>
+                    <h3 class="text-xl font-bold mt-2">Micro-Acción</h3>
+                    <p class="text-gray-600">Fácil de empezar, gran impacto en tu entorno inmediato.</p>
+                </div>
+                <div class="card">
+                    <span style="font-size: 3rem; color: var(--color-secondary);">🏡</span>
+                    <h3 class="text-xl font-bold mt-2">Comunidad</h3>
+                    <p class="text-gray-600">Conecta con otros activistas urbanos en tu ciudad.</p>
+                </div>
+                <div class="card">
+                    <span style="font-size: 3rem; color: var(--color-secondary);">🌎</span>
+                    <h3 class="text-xl font-bold mt-2">Futuro</h3>
+                    <p class="text-gray-600">Contribuye directamente a la calidad del aire.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de Página (Footer) Compartido -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Verde Ciudad. Todos los derechos reservados.</p>
+            <div class="mt-4">
+                <a href="#" class="social-link">📘</a> <!-- Facebook -->
+                <a href="#" class="social-link">📸</a> <!-- Instagram -->
+                <a href="#" class="social-link">🐦</a> <!-- Twitter -->
+                <a href="#" class="social-link">✉️</a> <!-- Email/Contacto -->
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

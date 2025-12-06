@@ -1,0 +1,145 @@
+/* --- Estilos Generales --- */
+:root {
+    --color-primary: #065f46; /* Verde Principal (Verde Oscuro - Forest Green) */
+    --color-secondary: #4ade80; /* Nuevo Verde de Acento (Verde Hierba - Grassy Green) */
+    --color-text: #1f2937; /* Gris Oscuro */
+    --color-background: #f9fafb; /* Blanco grisáceo */
+    --color-accent-gray: #6b7280; /* Gris para acentos */
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    margin: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* --- Header y Navegación --- */
+.header {
+    background-color: var(--color-primary); /* Verde Oscuro */
+    color: white;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.nav-menu {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 0;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--color-secondary); /* Nuevo Verde de Acento */
+    border-bottom: 2px solid var(--color-secondary);
+}
+
+/* --- Botones --- */
+.btn-primary {
+    background-color: var(--color-secondary); /* Nuevo Verde de Acento */
+    color: var(--color-primary); /* Texto más oscuro para contraste */
+    padding: 0.75rem 2rem;
+    border-radius: 0.5rem;
+    font-weight: 700; /* Más peso para que resalte */
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary); /* Verde Oscuro */
+    color: white; /* Texto blanco en hover */
+    transform: translateY(-1px);
+}
+
+/* --- Secciones y Tarjetas --- */
+.section {
+    padding: 4rem 0;
+}
+
+.card {
+    background-color: white;
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: #374151; /* Gris oscuro */
+    color: #d1d5db; /* Gris claro */
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.social-link {
+    color: #d1d5db;
+    margin: 0 0.5rem;
+    font-size: 1.5rem;
+    transition: color 0.3s ease;
+}
+
+.social-link:hover {
+    color: var(--color-secondary); /* Nuevo Verde de Acento */
+}
+
+/* --- Responsive Design (Móvil Primero) --- */
+@media (max-width: 768px) {
+    .nav-menu {
+        flex-direction: column;
+        display: none; /* Ocultar en móvil, se manejaría con JS para el toggle */
+    }
+
+    .header .container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-link {
+        width: 100%;
+        padding: 0.5rem 1rem;
+        border-bottom: none;
+    }
+
+    .grid-3-cols {
+        grid-template-columns: 1fr;
+    }
+
+    .banner-content {
+        padding: 2rem;
+        text-align: center;
+    }
+}
+
+@media (min-width: 768px) {
+    .header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 1rem;
+    }
+
+    .grid-3-cols {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+    }
+}
